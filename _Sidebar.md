@@ -1,0 +1,43 @@
+## ✒6주간의 계획✒
+- [🔖기획서]()
+- [📝백로그]()
+
+## 🤝이것만은 지켜요🤝
+- 🤼‍♂️[Ground Rule]()
+- 🌲[브랜치 전략]()
+- ☸️[Coding Convention]()
+
+
+## 🤔고민의 흔적🤔
+<details>
+    <summary>프론트엔드</summary>
+    
+- [(예시)Redux가 아닌 Recoil을 선택한 이유](https://sdk)
+</details>
+<details>
+    <summary>백엔드</summary>
+</details>
+
+
+## 📃 데일리 스크럼 📃
+
+<details>
+    <summary>🏃1주차(기획)</summary>
+</details>
+<details>
+    <summary>🏃2주차(개발1)</summary>
+</details>
+<details>
+    <summary>🏃3주차(개발2)</summary>
+</details>
+<details>
+    <summary>🏃4주차(개발3)</summary>
+</details>
+<details>
+    <summary>🏃5주차(개발4)</summary>
+</details>
+<details>
+    <summary>🏃6주차(테스트및데모)</summary>
+</details>
+
+## [⚙️ 기술 스택 ⚙️]()
