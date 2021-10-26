@@ -4,7 +4,7 @@
 - [📝요구사항](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 
 ## 🤝이것만은 지켜요🤝
-- 🤼‍♂️[Ground Rule]()
+- 🤼‍♂️[Ground Rule](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - 🌲[브랜치 전략](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%AD-%EC%A0%84%EB%9E%B5)
 - ☸️[Coding Convention]()
 
