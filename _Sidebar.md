@@ -20,7 +20,7 @@
 </details>
 
 
-## 📃 데일리 스크럼 📃
+## 📃 데일리 스크럼 & 회고 📃
 
 <details>
     <summary>🏃1주차(기획)</summary>
