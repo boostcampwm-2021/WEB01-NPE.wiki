@@ -1,6 +1,7 @@
 ## ✒6주간의 계획✒
 - [🔖기획서]()
 - [📝백로그]()
+- [📝요구사항](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 
 ## 🤝이것만은 지켜요🤝
 - 🤼‍♂️[Ground Rule]()
