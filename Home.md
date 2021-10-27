@@ -10,7 +10,7 @@ Welcome to the WEB01 wiki!
 ## 📅데일리 스크럼/회고
 |WEEK| 월  | 화 | 수 | 목 | 금 | 토 |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| 1주차 |[10/25](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1025)|[10/26](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1026)|[10/27]()|[10/28]()|[10/29]()|[10/30]()|
+| 1주차 |[10/25](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1025)|[10/26](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1026)|[10/27](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1027)|[10/28]()|[10/29]()|[10/30]()|
 | 2주차 |[11/1]()|[11/2]()|[11/3]()|[11/4]()|[11/5]()|[11/6]()|
 | 3주차 |[11/8]()|[11/9]()|[11/10]()|[11/11]()|[11/12]()|[11/13]()|
 | 4주차 |[11/15]()|[11/16]()|[11/17]()|[11/18]()|[11/19]()|[11/20]()|
