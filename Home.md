@@ -3,7 +3,7 @@ Welcome to the WEB01 wiki!
 
 | 안승재 🕸 | 장다윗 🕸 | 조승희 🕸 | 황우진 🕸 |
 | :---: | :---: | :---: | :---: |
-| <img src="https://user-images.githubusercontent.com/49035066/138902384-74aa03f1-e2ad-4584-9f1c-a6168b3cd2ef.jpg" width="500px"> | <img src="https://i.imgur.com/xn5aB6i.png" width="500px"> | <img src="https://avatars.githubusercontent.com/u/50866506?v=4" width="500px"> | <img src="https://avatars.githubusercontent.com/u/67536413?v=4" width="500px"> | 
+| <img src="https://user-images.githubusercontent.com/49035066/138902384-74aa03f1-e2ad-4584-9f1c-a6168b3cd2ef.jpg" width="500px"> | <img src="https://i.ibb.co/pXTkwJV/image.jpg" width="500px"> | <img src="https://avatars.githubusercontent.com/u/50866506?v=4" width="500px"> | <img src="https://avatars.githubusercontent.com/u/67536413?v=4" width="500px"> | 
 | [@getState](https://github.com/getState) | [@david02324](https://github.com/david02324) | [@sa02045](https://github.com/sa02045)| [@hwangwoojin](https://github.com/hwangwoojin) |
 | 열심히 살자 | 열심히 살자 | 열심히 살자 | 집에서 작업중 🏠 |
 
