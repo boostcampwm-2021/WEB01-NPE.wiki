@@ -37,6 +37,8 @@
 - [11/1](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1101)
 - [11/2](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1102)
 - [11/3](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1103)
+- [11/4](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1104)
+- [11/5](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/11-05-WEB01-%ED%9A%8C%EA%B3%A0)
 </details>
 <details>
     <summary>🏃3주차(개발2)</summary>
