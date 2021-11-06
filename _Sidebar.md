@@ -17,6 +17,7 @@
 </details>
 <details>
     <summary>백엔드</summary>
+- [TypeORM JOIN 을 통한 쿼리 작성](https://dawitblog.tistory.com/176)
 </details>
 
 
