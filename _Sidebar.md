@@ -19,6 +19,7 @@
     <summary>백엔드</summary>
 
 - [TypeORM JOIN 을 통한 쿼리 작성](https://dawitblog.tistory.com/176)
+- [TypeGraphQL 적용을 통해 구조 개선하기](https://dawitblog.tistory.com/177)
 </details>
 
 
