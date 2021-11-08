@@ -29,3 +29,8 @@ ServerSide Renering + useSWR
 # useSWR
 - 질문글을 주기적으로 가져오기
 - 캐싱 
+
+
+
+## 참고
+[useSWR 무한스크롤구현](https://roy-jung.github.io/201130_swr-graphql-infinite-scroll/)
