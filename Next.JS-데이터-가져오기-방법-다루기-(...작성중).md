@@ -2,7 +2,7 @@ ver : 2021-11-08
 author : sa02045(조승희)
 
 ## 서버사이드 렌더링
-[](!https://wp.apollographql.com/wp-content/uploads/2021/03/Server-side_Rendering_3-1200x480.png)
+![](!https://wp.apollographql.com/wp-content/uploads/2021/03/Server-side_Rendering_3-1200x480.png)
 
 
 ### 언제?
