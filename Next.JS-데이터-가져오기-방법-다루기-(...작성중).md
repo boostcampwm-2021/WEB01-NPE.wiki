@@ -1,4 +1,5 @@
-ver 2021-11-08
+ver : 2021-11-08
+author : sa02045(조승희)
 
 ## 서버사이드 렌더링
 
@@ -27,3 +28,4 @@ ServerSide Renering + useSWR
 
 # useSWR
 - 질문글을 주기적으로 가져오기
+- 캐싱 
