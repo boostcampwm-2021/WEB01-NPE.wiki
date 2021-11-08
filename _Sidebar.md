@@ -12,8 +12,7 @@
 ## 🤔고민의 흔적🤔
 <details>
     <summary>프론트엔드</summary>
-    
-- [(예시)Redux가 아닌 Recoil을 선택한 이유](https://sdk)
+- [Next.JS 데이터 가져오기[ ()
 </details>
 <details>
     <summary>백엔드</summary>
