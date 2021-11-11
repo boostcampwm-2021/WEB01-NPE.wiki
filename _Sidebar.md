@@ -58,4 +58,4 @@
     <summary>🏃6주차(테스트및데모)</summary>
 </details>
 
-## [⚙️ 기술 스택 ⚙️]()
+## [⚙️ 기술 스택 ⚙️](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
