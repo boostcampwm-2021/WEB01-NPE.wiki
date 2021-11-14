@@ -2,7 +2,7 @@
 
 ## 목차
 
-* import
+1. import
 
 ### import 
 
