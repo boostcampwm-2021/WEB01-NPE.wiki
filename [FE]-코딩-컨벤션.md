@@ -1,19 +1,17 @@
-- ver [2021-11-14] (첫번째 수정)
+| ver [2021-11-14] (첫번째 수정) 작성자 조승희
 
-### 목차
+## 목차
 
 * import
 
+### import 
 
-## import 
-
-
-### 규칙
+#### 규칙
 1. 외부모듈 내부모듈 구분하기위해 `한 줄 띄우기`
 2. 내부모듈은 항상 `alias` 적용하기
 3. `components`는 Atom - Molecule - Organisms - Template 순서대로 import하기
 
-### 순서
+#### 순서
 ```js
 // 외부모듈
    // react, next
