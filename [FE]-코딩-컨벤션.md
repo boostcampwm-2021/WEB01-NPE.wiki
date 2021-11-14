@@ -1,10 +1,10 @@
 | ver [2021-11-14] (첫번째 수정) 작성자 조승희
 
-목차
-[1.import](#import)
-[2.Styled Components](#Styled-Components)
-[3.API 변수명](#API-변수명)
-[4.Type 변수명](#Type-변수명)
+# 목차
+1. [import](#import)
+2. [Styled Components](#Styled-Components)
+3. [API 변수명](#API-변수명)
+4. [Type 변수명](#Type-변수명)
 
 # import
 
