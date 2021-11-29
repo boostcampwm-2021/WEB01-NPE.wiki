@@ -22,6 +22,7 @@
 
 - [TypeORM JOIN 을 통한 쿼리 작성](https://dawitblog.tistory.com/176)
 - [TypeGraphQL 적용을 통해 구조 개선하기](https://dawitblog.tistory.com/177)
+- [TypeDI를 통한 의존관계 주입과 관심사의 분리](https://dawitblog.tistory.com/178)
 </details>
 
 
