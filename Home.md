@@ -25,17 +25,21 @@ Welcome to the WEB01 wiki!
 
 ### 🧩 [**BE TypeORM JOIN을 통한 쿼리 작성**](https://dawitblog.tistory.com/176)
 
-- 
+- TypeORM 쿼리를 어떻게 작성해야 할까?
 
 ---
 
 ### 🛠️ [**BE TypeGraphQL 적용을 통해 구조 개선**](https://dawitblog.tistory.com/177)
 
-- 
+- Typescipt + Express + TypeORM 을 사용한다면 최고의 선택!
 
 ---
 
 ### 🎉 [**BE TypeDI를 사용한 의존성 주입과 관심사의 분리**](https://dawitblog.tistory.com/178)
+
+- 견고한 아키텍쳐를 만들기 위한 고민
+
+---
 
 ## 📅데일리 스크럼/회고
 |WEEK| 월  | 화 | 수 | 목 | 금 | 토 |
