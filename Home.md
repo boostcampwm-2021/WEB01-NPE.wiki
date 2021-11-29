@@ -7,6 +7,34 @@ Welcome to the WEB01 wiki!
 | [@getState](https://github.com/getState) | [@david02324](https://github.com/david02324) | [@sa02045](https://github.com/sa02045)| [@hwangwoojin](https://github.com/hwangwoojin) |
 | 저희 10분만 쉬었다 할까요..? | 네 알겠습니다~ | 그렇게 하면 될 것 같아요 | 작업한거 노션 링크좀 올려주세요 |
 
+## **🤔고민의 흔적🤔**
+
+### 🚥 [**FE 코딩 컨벤션**](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%5BFE%5D-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+- import 순서부터 변수명 까지 규칙을 만듭니다.
+- ESLint, Prettier로는 잡지 못하는 부분을 이곳에 담았습니다.
+
+---
+
+### ✨ [Next.js를 적용하면서 생긴 문제](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/Next.js%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EB%A9%B4%EC%84%9C-%EA%B2%AA%EA%B2%8C%EB%90%9C-%EB%AC%B8%EC%A0%9C)
+
+- Markdown 라이브러리가 서버사이드 렌더링을 지원하지 않는 경우
+- 특정 컴포넌트만 클라이언트 렌더링으로 바꾸는 Dynamic import
+
+---
+
+### 🧩 [**BE TypeORM JOIN을 통한 쿼리 작성**](https://dawitblog.tistory.com/176)
+
+- 
+
+---
+
+### 🛠️ [BE TypeGraphQL 적용을 통해 구조 개선](https://dawitblog.tistory.com/177)
+
+- 
+
+---
+
 ## 📅데일리 스크럼/회고
 |WEEK| 월  | 화 | 수 | 목 | 금 | 토 |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
