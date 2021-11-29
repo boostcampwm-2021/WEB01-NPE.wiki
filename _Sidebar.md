@@ -69,6 +69,10 @@
 </details>
 <details>
     <summary>🏃6주차(테스트및데모)</summary>
+- [11/29](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1129)
+- [11/30](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1130)
+- [12/01](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1201)
+- [12/02](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1202)
 </details>
 
 ## 🎏 위클리 스프린트 🎏
