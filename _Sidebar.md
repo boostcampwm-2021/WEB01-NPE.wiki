@@ -74,6 +74,7 @@
 ## 🎏 위클리 스프린트 🎏
 - [Week2](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 - [Week4](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-4%EC%A3%BC%EC%B0%A8)
+- [Week6](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 
 ## [⚙️ 기술 스택 ⚙️](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
