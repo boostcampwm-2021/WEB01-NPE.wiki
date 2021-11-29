@@ -29,11 +29,13 @@ Welcome to the WEB01 wiki!
 
 ---
 
-### 🛠️ [BE TypeGraphQL 적용을 통해 구조 개선](https://dawitblog.tistory.com/177)
+### 🛠️ [**BE TypeGraphQL 적용을 통해 구조 개선**](https://dawitblog.tistory.com/177)
 
 - 
 
 ---
+
+### 🎉 [**BE TypeDI를 사용한 의존성 주입과 관심사의 분리**](https://dawitblog.tistory.com/178)
 
 ## 📅데일리 스크럼/회고
 |WEEK| 월  | 화 | 수 | 목 | 금 | 토 |
