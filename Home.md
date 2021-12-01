@@ -23,6 +23,13 @@ Welcome to the WEB01 wiki!
 
 ---
 
+### 🥨 [사용자 인증을 위해 NextAuth.js 를 활용한 경험](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9D%B8%EC%A6%9D%EC%9D%84-%EC%9C%84%ED%95%B4-NextAuth.js-%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B2%BD%ED%97%98)
+
+- NextAuth.js 사용기
+- 사용자 인증 처리를 위해 사용했지만 취약점을 발견하고 개선한 경험
+
+---
+
 ### 🧩 [**BE TypeORM JOIN을 통한 쿼리 작성**](https://dawitblog.tistory.com/176)
 
 - TypeORM 쿼리를 어떻게 작성해야 할까?
