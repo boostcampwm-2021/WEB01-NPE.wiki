@@ -15,6 +15,7 @@
 
 - [FE 코딩 컨벤션](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%5BFE%5D-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [Next.js에서 부분 클라이언트 렌더링](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/Next.js%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EB%A9%B4%EC%84%9C-%EA%B2%AA%EA%B2%8C%EB%90%9C-%EB%AC%B8%EC%A0%9C)
+- [사용자 인증을 위해 NextAuth.js 를 활용한 경험](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9D%B8%EC%A6%9D%EC%9D%84-%EC%9C%84%ED%95%B4-NextAuth.js-%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B2%BD%ED%97%98)
 
 </details>
 <details>
