@@ -2,9 +2,41 @@ Next.js 에서 사용자 인증을 어떻게 처리할까 고민하다가 NextAu
 
 ![](https://next-auth.js.org/img/social-media-card.png)
 
-NextAuth.js 는 Next.js 에서 쉽게 인증을 제공하고, CSRF 방지를 위한 토큰을 제공하며, Google 이나 GitHub 등의 oAuth2 를 쉽게 사용할 수 있는 이점이 있습니다. 그래서 좋아보여서 적용했습니다만...
+NextAuth.js 는 Next.js 에서 쉽게 인증을 제공하고, CSRF 방지를 위한 토큰을 제공하며, Google 이나 GitHub 등의 oAuth2 를 쉽게 사용할 수 있는 이점이 있습니다. 그래서 좋아보여서 적용했습니다.
 
-그래도 더 보안적으로 신경써야 하는 부분들이 있었습니다.
+```javascript
+// app.tsx
+
+import { Provider as SessionProvider } from "next-auth/client";
+
+function MyApp({ Component, pageProps }: AppProps) {
+  const sessionOptions = {
+    clientMaxAge: 10000,
+    keepAlive: 10000,
+  };
+  return (
+    <SessionProvider options={sessionOptions} session={pageProps.session}>
+      <Component {...pageProps} />
+    </SessionProvider>
+  );
+}
+```
+
+사용할때는 간단하게 `useSession` 을 통해 세션의 사용자 정보를 가져올 수 있습니다.
+
+```javascript
+// SomeComponent.tsx
+
+import { useSession } from "next-auth/client";
+
+...
+
+const [session, loading] = useSession();
+```
+
+간단하죠? 여기서 끝나면 좋았겠지만...
+
+더 보안적으로 신경써야 하는 부분들이 있었습니다.
 
 ## API 서버 인증 문제
 
