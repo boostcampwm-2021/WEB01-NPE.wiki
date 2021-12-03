@@ -1,6 +1,6 @@
 ## ✒6주간의 계획✒
-- [🔖기획서]()
-- [📝백로그]()
+- [🔖기획서](https://docs.google.com/presentation/d/1N2xDlzOrDnR9DSsIhM2_mKLwdTQQFOScb-WeAVDvKA4/edit#slide=id.gfb2686780f_0_1)
+- [📝백로그](https://road-yarrow-9e0.notion.site/e1e27a7d24d547e389999087e8bfb40f)
 - [📝요구사항](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 
 ## 🤝이것만은 지켜요🤝
