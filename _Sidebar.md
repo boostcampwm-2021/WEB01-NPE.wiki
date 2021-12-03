@@ -68,7 +68,6 @@
 <details>
     <summary>🏃5주차(개발4)</summary>
 
-- [스프린트](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8(%EC%9B%94%EC%9A%94%EC%9D%BC)
 - [11/22](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1122)
 - [11/23](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1123)
 - [11/24](https://github.com/boostcampwm-2021/WEB01-NPE/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1124)
