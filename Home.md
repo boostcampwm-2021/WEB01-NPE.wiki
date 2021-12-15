@@ -30,7 +30,7 @@ Welcome to the WEB01 wiki!
 
 ---
 
-### 🧩 [**BE TypeORM JOIN을 통한 쿼리 작성**](https://dawitblog.tistory.com/176)
+### 🧩 [**BE [TypeORM] 쿼리빌더를 통해 데이터 가져오기**](https://dawitblog.tistory.com/176)
 
 - TypeORM 쿼리를 어떻게 작성해야 할까?
 
